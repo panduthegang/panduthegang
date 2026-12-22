@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="114" viewBox="0 0 960 114" fill="none" role="img" aria-label="Statistics ledger: 50 public repositories, 49 live deployments, 69 GitHub stars, 2x national hackathon podiums">
+  <defs>
+    <clipPath id="ledClip">
+      <rect width="960" height="114" rx="10"/>
+    </clipPath>
+  </defs>
+  <style>
+    .serif { font-family: 'Palatino Linotype', 'Book Antiqua', Georgia, 'Times New Roman', serif; }
+    .mono { font-family: 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace; }
+    @keyframes scanRule {
+      0% { transform: translateX(-240px); }
+      100% { transform: translateX(980px); }
+    }
+    .scan { animation: scanRule 6s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    @media (prefers-reduced-motion: reduce) { .scan { animation: none; } }
+  </style>
+
+  <g clip-path="url(#ledClip)">
+    <rect width="960" height="114" fill="#FAF9F5"/>
+
+    <!-- Single-sheet ledger hairlines -->
+    <line x1="240" y1="16" x2="240" y2="98" stroke="#E5E0D5" stroke-width="1"/>
+    <line x1="480" y1="16" x2="480" y2="98" stroke="#E5E0D5" stroke-width="1"/>
+    <line x1="720" y1="16" x2="720" y2="98" stroke="#E5E0D5" stroke-width="1"/>
+
+    <!-- Tiny cobalt registration stars on bottom rule -->
+    <rect class="scan" x="0" y="111.5" width="220" height="2.5" fill="#0044B8"/>
+
+    <!-- Column 1 -->
+    <text x="32" y="58" class="serif" font-size="42" font-weight="400" fill="#0044B8">50</text>
+    <text x="32" y="80" class="mono" font-size="10.5" letter-spacing="1.1" fill="#1C1917">PUBLIC REPOS</text>
+    <text x="32" y="96" class="mono" font-size="10" fill="#726D64">Since July 2023</text>
+
+    <!-- Column 2 -->
+    <text x="272" y="58" class="serif" font-size="42" font-weight="400" fill="#0044B8">49</text>
+    <text x="272" y="80" class="mono" font-size="10.5" letter-spacing="1.1" fill="#1C1917">LIVE DEPLOYMENTS</text>
+    <text x="272" y="96" class="mono" font-size="10" fill="#726D64">98% shipped publicly</text>
+
+    <!-- Column 3 -->
+    <text x="512" y="58" class="serif" font-size="42" font-weight="400" fill="#0044B8">69</text>
+    <text x="512" y="80" class="mono" font-size="10.5" letter-spacing="1.1" fill="#1C1917">GITHUB STARS</text>
+    <text x="512" y="96" class="mono" font-size="10" fill="#726D64">Across open-source work</text>
+
+    <!-- Column 4 -->
+    <text x="752" y="58" class="serif" font-size="42" font-weight="400" fill="#C84326">2×</text>
+    <text x="752" y="80" class="mono" font-size="10.5" letter-spacing="1.1" fill="#1C1917">HACKATHON PODIUMS</text>
+    <text x="752" y="96" class="mono" font-size="10" fill="#726D64">1st &amp; 2nd · 2025 season</text>
+  </g>
+  <rect x="0.5" y="0.5" width="959" height="113" rx="10" stroke="#DDD8CC" stroke-width="1"/>
+</svg>

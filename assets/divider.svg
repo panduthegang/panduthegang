@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="28" viewBox="0 0 960 28" fill="none" role="img" aria-label="Editorial divider rule">
+  <defs>
+    <linearGradient id="ruleL" x1="0" y1="0" x2="462" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C8C2B4" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#C8C2B4" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#C8C2B4" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="ruleR" x1="498" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C8C2B4" stop-opacity="0.85"/>
+      <stop offset="78%" stop-color="#C8C2B4" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#C8C2B4" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clipL"><rect x="72" y="10" width="390" height="8"/></clipPath>
+    <clipPath id="clipR"><rect x="498" y="10" width="390" height="8"/></clipPath>
+  </defs>
+  <line x1="0" y1="14" x2="462" y2="14" stroke="url(#ruleL)" stroke-width="1"/>
+  <line x1="498" y1="14" x2="960" y2="14" stroke="url(#ruleR)" stroke-width="1"/>
+  <g clip-path="url(#clipL)">
+    <rect x="-100" y="13.2" width="100" height="1.6" fill="#0044B8" opacity="0.7">
+      <animate attributeName="x" values="-100;462" dur="4.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g clip-path="url(#clipR)">
+    <rect x="498" y="13.2" width="100" height="1.6" fill="#0044B8" opacity="0.7">
+      <animate attributeName="x" values="498;960" dur="4.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g transform="translate(480, 14)">
+    <path d="M0 -6 L1.6 -1.6 L6 0 L1.6 1.6 L0 6 L-1.6 1.6 L-6 0 L-1.6 -1.6 Z" fill="#0044B8">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="3.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>

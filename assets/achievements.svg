@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="196" viewBox="0 0 960 196" fill="none" role="img" aria-label="Hackathon wins 2025: 1st Place at GDG Cloud Mumbai Code The Cloud and 1st Runner Up at SuPrathon 2K25">
+  <defs>
+    <linearGradient id="cbGrad" x1="0" y1="0" x2="472" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A4CC7"/>
+      <stop offset="100%" stop-color="#003699"/>
+    </linearGradient>
+    <linearGradient id="sheenLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sheenWarm" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0044B8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0044B8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0044B8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cLeft"><rect x="0" y="0" width="470" height="196" rx="10"/></clipPath>
+    <clipPath id="cRight"><rect x="490" y="0" width="470" height="196" rx="10"/></clipPath>
+  </defs>
+  <style>
+    .serif { font-family: 'Palatino Linotype', 'Book Antiqua', Georgia, 'Times New Roman', serif; }
+    .sans { font-family: 'Helvetica Neue', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace; }
+    @keyframes glide {
+      0% { transform: translateX(-180px) skewX(-18deg); }
+      50%, 100% { transform: translateX(640px) skewX(-18deg); }
+    }
+    @keyframes turnStar {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .g1 { animation: glide 6.5s ease-in-out infinite; }
+    .g2 { animation: glide 6.5s ease-in-out 3.1s infinite; }
+    .rot { animation: turnStar 18s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { .g1, .g2, .rot { animation: none; } }
+  </style>
+
+  <!-- LEFT: Cobalt Plate (1st Place · GDG Cloud Mumbai 2025) -->
+  <g clip-path="url(#cLeft)">
+    <rect x="0" y="0" width="470" height="196" fill="url(#cbGrad)"/>
+    <rect class="g1" x="0" y="0" width="130" height="196" fill="url(#sheenLight)"/>
+
+    <!-- Rotating subtle editorial star mark -->
+    <g transform="translate(422, 42)">
+      <g class="rot">
+        <path d="M0 -13 L3.2 -3.2 L13 0 L3.2 3.2 L0 13 L-3.2 3.2 L-13 0 L-3.2 -3.2 Z" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="1" fill="none"/>
+        <circle cx="0" cy="0" r="2" fill="#F7F5F0" fill-opacity="0.7"/>
+      </g>
+    </g>
+
+    <text x="32" y="42" class="mono" font-size="10.5" letter-spacing="1.5" fill="#DCE8FF">01 · FIRST PLACE  /  JUNE 10–11, 2025</text>
+    <text x="32" y="88" class="serif" font-size="31" font-weight="400" fill="#F7F5F0">Code The Cloud</text>
+    <text x="32" y="114" class="sans" font-size="13.5" fill="#DCE8FF">GDG Cloud Mumbai · CCD Edition (24-Hour Hackathon)</text>
+
+    <line x1="32" y1="140" x2="438" y2="140" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+    <text x="32" y="166" class="mono" font-size="11" fill="#F7F5F0">Team AI Guardians  ·  VerifAI multilingual news verification</text>
+  </g>
+  <rect x="0.5" y="0.5" width="469" height="195" rx="10" stroke="#003699" stroke-width="1"/>
+
+  <!-- RIGHT: Archival Ivory Plate (1st Runner Up · SuPrathon 2K25) -->
+  <g clip-path="url(#cRight)">
+    <rect x="490" y="0" width="470" height="196" fill="#FAF9F5"/>
+    <rect class="g2" x="490" y="0" width="130" height="196" fill="url(#sheenWarm)"/>
+
+    <!-- Subtle rotating editorial star mark -->
+    <g transform="translate(912, 42)">
+      <g class="rot">
+        <path d="M0 -13 L3.2 -3.2 L13 0 L3.2 3.2 L0 13 L-3.2 3.2 L-13 0 L-3.2 -3.2 Z" stroke="#C84326" stroke-opacity="0.45" stroke-width="1" fill="none"/>
+        <circle cx="0" cy="0" r="2" fill="#C84326" fill-opacity="0.75"/>
+      </g>
+    </g>
+
+    <text x="522" y="42" class="mono" font-size="10.5" letter-spacing="1.5" fill="#C84326">02 · 1ST RUNNER UP  /  JULY 18–20, 2025</text>
+    <text x="522" y="88" class="serif" font-size="31" font-weight="400" fill="#141413">SuPrathon 2K25</text>
+    <text x="522" y="114" class="sans" font-size="13.5" fill="#4A463F">National Level Virtual Hackathon</text>
+
+    <line x1="522" y1="140" x2="928" y2="140" stroke="#E5E0D5" stroke-width="1"/>
+    <text x="522" y="166" class="mono" font-size="11" fill="#4A463F">Recognized for product design &amp; resilient full-stack delivery</text>
+  </g>
+  <rect x="490.5" y="0.5" width="469" height="195" rx="10" stroke="#DDD8CC" stroke-width="1"/>
+</svg>

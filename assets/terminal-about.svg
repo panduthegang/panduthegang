@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="264" viewBox="0 0 960 264" fill="none" role="img" aria-label="About Harsh Rathod and repository language index across 50 public repositories">
+  <defs>
+    <clipPath id="abClip">
+      <rect x="0" y="0" width="960" height="264" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .serif { font-family: 'Palatino Linotype', 'Book Antiqua', Georgia, 'Times New Roman', serif; }
+    .sans { font-family: 'Helvetica Neue', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace; }
+
+    @keyframes barTS { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    .b-anim { transform-origin: 644px 0px; animation: barTS 1.3s cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .d1 { animation-delay: 0.1s; }
+    .d2 { animation-delay: 0.25s; }
+    .d3 { animation-delay: 0.4s; }
+    .d4 { animation-delay: 0.55s; }
+    @media (prefers-reduced-motion: reduce) {
+      .b-anim { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#abClip)">
+    <rect width="960" height="264" fill="#F7F5F0"/>
+
+    <!-- Center vertical architectural hairline -->
+    <line x1="608" y1="0" x2="608" y2="264" stroke="#DDD8CC" stroke-width="1"/>
+    <!-- Registration star centered on divider -->
+    <g transform="translate(608, 30)">
+      <path d="M0 -4.5 L1.2 -1.2 L4.5 0 L1.2 1.2 L0 4.5 L-1.2 1.2 L-4.5 0 L-1.2 -1.2 Z" fill="#0044B8"/>
+    </g>
+
+    <!-- LEFT: Editorial Monograph Bio -->
+    <text x="36" y="42" class="mono" font-size="10.5" letter-spacing="1.6" fill="#0044B8">01. PRACTICE &amp; FOCUS</text>
+
+    <text x="36" y="84" class="serif" font-size="25.5" font-weight="400" fill="#141413">I craft software that doesn’t just look</text>
+    <text x="36" y="114" class="serif" font-size="25.5" font-weight="400" fill="#141413">right — <tspan font-style="italic" fill="#0044B8">it works under pressure.</tspan></text>
+
+    <text x="36" y="150" class="sans" font-size="13.5" fill="#4A463F">Working across React, TypeScript, Java Spring Boot, Kotlin &amp; cloud tooling,</text>
+    <text x="36" y="170" class="sans" font-size="13.5" fill="#4A463F">I turn complex problems into products that ship cleanly and scale with clarity.</text>
+
+    <line x1="36" y1="196" x2="572" y2="196" stroke="#E5E0D5" stroke-width="1"/>
+
+    <!-- Three concise principles -->
+    <text x="36" y="220" class="serif" font-size="13.5" font-style="italic" fill="#0044B8">i.</text>
+    <text x="52" y="220" class="sans" font-size="12.5" font-weight="500" fill="#1C1917">Ownership &amp; execution</text>
+
+    <text x="218" y="220" class="serif" font-size="13.5" font-style="italic" fill="#0044B8">ii.</text>
+    <text x="236" y="220" class="sans" font-size="12.5" font-weight="500" fill="#1C1917">Systems thinking</text>
+
+    <text x="378" y="220" class="serif" font-size="13.5" font-style="italic" fill="#0044B8">iii.</text>
+    <text x="398" y="220" class="sans" font-size="12.5" font-weight="500" fill="#1C1917">Clarity on deadlines</text>
+
+    <text x="36" y="244" class="mono" font-size="10.5" fill="#726D64">React · TypeScript · Java Spring Boot · Supabase · Firebase · Kotlin</text>
+
+    <!-- RIGHT: Repository Language Index (tabular precision, compositor-only scaleX) -->
+    <text x="644" y="42" class="mono" font-size="10.5" letter-spacing="1.6" fill="#0044B8">REPOSITORY INDEX</text>
+    <text x="924" y="42" text-anchor="end" class="mono" font-size="10.5" fill="#726D64">N = 50</text>
+
+    <line x1="644" y1="54" x2="924" y2="54" stroke="#E5E0D5" stroke-width="1"/>
+
+    <!-- TypeScript -->
+    <text x="644" y="84" class="sans" font-size="13" font-weight="600" fill="#141413">TypeScript</text>
+    <text x="924" y="84" text-anchor="end" class="mono" font-size="11.5" fill="#0044B8">37 · 74%</text>
+    <rect x="644" y="93" width="280" height="5" fill="#E5E0D5"/>
+    <rect class="b-anim d1" x="644" y="93" width="207" height="5" fill="#0044B8"/>
+
+    <!-- HTML / CSS -->
+    <text x="644" y="130" class="sans" font-size="13" font-weight="600" fill="#141413">HTML &amp; CSS</text>
+    <text x="924" y="130" text-anchor="end" class="mono" font-size="11.5" fill="#4A463F">06 · 12%</text>
+    <rect x="644" y="139" width="280" height="5" fill="#E5E0D5"/>
+    <rect class="b-anim d2" x="644" y="139" width="34" height="5" fill="#3B6AC7"/>
+
+    <!-- JavaScript -->
+    <text x="644" y="176" class="sans" font-size="13" font-weight="600" fill="#141413">JavaScript</text>
+    <text x="924" y="176" text-anchor="end" class="mono" font-size="11.5" fill="#4A463F">05 · 10%</text>
+    <rect x="644" y="185" width="280" height="5" fill="#E5E0D5"/>
+    <rect class="b-anim d3" x="644" y="185" width="28" height="5" fill="#6F8FD1"/>
+
+    <!-- Kotlin -->
+    <text x="644" y="222" class="sans" font-size="13" font-weight="600" fill="#141413">Kotlin (Android)</text>
+    <text x="924" y="222" text-anchor="end" class="mono" font-size="11.5" fill="#C84326">01 · 02%</text>
+    <rect x="644" y="231" width="280" height="5" fill="#E5E0D5"/>
+    <rect class="b-anim d4" x="644" y="231" width="10" height="5" fill="#C84326"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="959" height="263" rx="10" stroke="#DDD8CC" stroke-width="1"/>
+</svg>

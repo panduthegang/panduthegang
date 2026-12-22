@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="176" viewBox="0 0 468 176" fill="none" role="img" aria-label="04. Coding Hustlers — AI interview and skill assessment platform">
+  <defs>
+    <clipPath id="c"><rect width="468" height="176" rx="8"/></clipPath>
+  </defs>
+  <style>
+    .serif { font-family: 'Palatino Linotype', 'Book Antiqua', Georgia, 'Times New Roman', serif; }
+    .sans { font-family: 'Helvetica Neue', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace; }
+    @keyframes ringProg {
+      0%, 100% { stroke-dashoffset: 24; }
+      50% { stroke-dashoffset: 6; }
+    }
+    .arc { animation: ringProg 4s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .arc { animation: none; } }
+  </style>
+  <g clip-path="url(#c)">
+    <rect width="468" height="176" fill="#FAF9F5"/>
+
+    <text x="24" y="34" class="mono" font-size="10" letter-spacing="1.3" fill="#0044B8">04</text>
+    <text x="46" y="34" class="mono" font-size="10" letter-spacing="1.1" fill="#726D64">·  AI PLATFORM &amp; UI/UX  ·  2025</text>
+
+    <!-- Minimal circular proficiency ring -->
+    <g transform="translate(426, 36)">
+      <circle cx="0" cy="0" r="13" stroke="#E5E0D5" stroke-width="2.4" fill="none"/>
+      <circle class="arc" cx="0" cy="0" r="13" stroke="#0044B8" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="81.6" stroke-dashoffset="20" fill="none"/>
+      <circle cx="0" cy="0" r="2.2" fill="#C84326"/>
+    </g>
+
+    <text x="24" y="72" class="serif" font-size="25" font-weight="400" fill="#141413">Coding Hustlers</text>
+    <text x="24" y="98" class="sans" font-size="13" fill="#4A463F">Adaptive interview prep with real-time code</text>
+    <text x="24" y="116" class="sans" font-size="13" fill="#4A463F">evaluation, MCQ analytics &amp; role-based access.</text>
+
+    <line x1="24" y1="138" x2="444" y2="138" stroke="#E5E0D5" stroke-width="1"/>
+    <text x="24" y="159" class="mono" font-size="10.5" fill="#726D64">TypeScript · Firebase · Gemini AI</text>
+    <text x="444" y="159" text-anchor="end" class="mono" font-size="10.5" letter-spacing="0.6" fill="#0044B8">OPEN ↗</text>
+  </g>
+  <rect x="0.5" y="0.5" width="467" height="175" rx="8" stroke="#DDD8CC" stroke-width="1"/>
+</svg>
